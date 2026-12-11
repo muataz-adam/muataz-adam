@@ -44,6 +44,10 @@ Two development runs on the same 40 defined test cases improved the pass rate fr
 - **Saudia Technic** — Information Technology Intern (2026)
 - **SDAIA Academy** — Developing Generative AI Solutions, Certificate of Achievement (December 2026)
 
+## Intellectual property
+
+Author and rights holder of two software works associated with RiayahAI, registered with the Saudi Authority for Intellectual Property (SAIP) in November 2025 and May 2026. See the [RiayahAI engineering showcase](https://github.com/muataz-adam/riayah-ai-showcase) for the registration summary and scope. These registrations are not patents or medical approvals.
+
 ## Publication approach
 
 Selected work is presented through public case studies and reviewed project artifacts. Proprietary implementations, confidential organizational material, credentials, and internal infrastructure details are kept private. Third-party material remains subject to its respective rights and permissions.
