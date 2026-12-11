@@ -18,10 +18,10 @@ I am open to opportunities in AI engineering and software engineering.
 
 | Project | Role and contribution |
 | :--- | :--- |
-| [**Riayah AI**](https://www.muatazfallatah.sa/en/projects/riayah-ai) | **Founder & AI Solutions Architect** — Healthcare AI initiative involving knowledge retrieval, document analysis, and AI-assisted medication screening. Some services are limited; clinical validation has not been established. |
-| [**Darb Assist**](https://www.muatazfallatah.sa/en/projects/darb-assist) | **Individual capstone at SDAIA Academy** — Bilingual RAG assistant for a simulated transit network, with structured extraction, function calling, and deterministic refund eligibility rules. |
-| [**Shopping Agent**](https://www.muatazfallatah.sa/en/projects/shopping-agent) | **Project Lead & AI Full-Stack Developer** — Bilingual shopping assistant with structured intent extraction, product retrieval, budget validation, and conversational context. Functional core deployed; public search is restricted. |
-| **Saed — AI Workflow Automation & NLP** | **AI Department Lead** — Work on workflow automation and natural language processing. Internal systems and records are not published here. |
+| [**Riayah AI**](https://www.muatazfallatah.sa/en/projects/riayah-ai) · [GitHub](https://github.com/muataz-adam/riayah-ai-showcase) | **Founder & AI Solutions Architect** — Healthcare AI initiative involving knowledge retrieval, document analysis, and AI-assisted medication screening. Some services are limited; clinical validation has not been established. |
+| [**Darb Assist**](https://www.muatazfallatah.sa/en/projects/darb-assist) · [GitHub](https://github.com/muataz-adam/darb-fares-refunds-assistant) | **Individual capstone at SDAIA Academy** — Bilingual RAG assistant for a simulated transit network, with structured extraction, function calling, and deterministic refund eligibility rules. |
+| [**Shopping Agent**](https://www.muatazfallatah.sa/en/projects/shopping-agent) · [GitHub](https://github.com/muataz-adam/shopping-agent-showcase) | **Project Lead & AI Full-Stack Developer** — Bilingual shopping assistant with structured intent extraction, product retrieval, budget validation, and conversational context. Functional core deployed; public search is restricted. |
+| [**Saed — AI Workflow Automation & NLP**](https://www.muatazfallatah.sa/en/projects/workflow-automation) | **AI Department Lead** — Work on workflow automation and natural language processing. Source repositories, internal workflows, operational records and personal data remain private to protect organizational confidentiality. |
 
 ### Evaluation highlight — Darb Assist
 
