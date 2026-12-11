@@ -10,9 +10,11 @@
 
 ## About
 
-I am an Artificial Intelligence undergraduate at the University of Jeddah, an AI developer, and the founder of RiayahAI. My work focuses on generative AI, retrieval-augmented generation (RAG), intelligent workflows, and full-stack software engineering. I approach AI development with an emphasis on security, reliability, and practical evaluation.
+I am an AI engineer with an academic background in Artificial Intelligence from the University of Jeddah and the founder of RiayahAI. My work focuses on generative AI, large language models (LLMs), retrieval-augmented generation (RAG), AI agents, and intelligent systems.
 
-I am open to opportunities in AI engineering and software engineering.
+I use software development, system architecture, and API integration to build practical AI applications, with an emphasis on security, reliability, and technical evaluation.
+
+I am open to opportunities in AI engineering, generative AI, applied AI, and AI solutions engineering.
 
 ## Selected engineering projects
 
